@@ -47,3 +47,4 @@ tray.tray_destroy(handle: i64)
 
 Concept and API ported from `tray-icon` crate (MIT OR Apache-2.0)  
 https://github.com/tauri-apps/tray-icon
+See [LICENSE-UPSTREAM](LICENSE-UPSTREAM) for the upstream notice.
