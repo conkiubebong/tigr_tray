@@ -13,7 +13,7 @@
     "windows",
     "taskbar"
   ],
-  "latest": "v0.1.1",
+  "latest": "v0.1.2",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr_tray/releases/download/v0.1.0/tigr_tray-v0.1.0.zip",
@@ -25,6 +25,12 @@
       "url": "https://github.com/conkiubebong/tigr_tray/releases/download/v0.1.1/tigr_tray-v0.1.1.zip",
       "sha256": "5e3076284e910f719e20a10a0618f07a87467296e405a482bb85a6ee61bb7646",
       "date": "2026-12-16",
+      "dependencies": {}
+    },
+    "v0.1.2": {
+      "url": "https://github.com/conkiubebong/tigr_tray/releases/download/v0.1.2/tigr_tray-v0.1.2.zip",
+      "sha256": "6ecb766db3d5bba7cfd6761abef68cb84d604a68b99df7e97bcbd0a220763581",
+      "date": "2026-12-24",
       "dependencies": {}
     }
   },
